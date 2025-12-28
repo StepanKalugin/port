@@ -1,0 +1,201 @@
+img {
+    /* width: 200px; */
+
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    border: none;
+    outline: none;
+}
+
+html {
+font-size: 62.5%;
+}
+body {
+    background-color: aquamarine;
+    width: 100%;
+    height: 100vh;
+    overflow-x: hidden;
+    background-color: black;
+    color: white;
+}
+header {
+    margin-top:20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 1rem 9%;
+    filter: drop-shadow(10px 5px 5px  #0000  );
+
+    /* box-shadow: 5px 5px 10px 0px rgba(0, 0, 0, 0.3); */
+    background-color: transparent;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+}
+
+a.logo{
+font-size: 3rem;
+color: blue;
+font-weight: 800;
+cursor: pointer;
+transition: 1s ease;
+
+}
+a.logo:hover{
+    transform: scale(1.1) ;
+}
+nav a {
+    font-size: 1.8rem;
+    color: blue;
+    margin-left: 4rem;
+    font-weight: 500;
+    border-bottom: 3px solid transparent;
+    transition: 0.3s ease;
+}
+
+nav a.active, nav a:hover{
+    color:blue;
+    border-bottom: 3px solid blue;
+
+}
+section.home {
+    min-height: 100vh;
+    padding: 10rem 9%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    gap: 8rem;
+}
+
+.home-img{
+    border-radius: 50%;
+}
+.home-img img {
+    border-radius: 50%;
+    position: relative;
+    width: 32vw;
+    box-shadow: 0px 0px 30px 10px lightblue;
+    transition: 0.5s linear;
+}
+.home-img img:hover{
+    box-shadow: 0px 0px 30px 20px lightblue;
+}
+.home .home-content h1{
+    font-size: 6rem;
+    font-weight: 100;
+    line-height: 1.3;
+}
+span {
+color :blue;
+}
+.home-content h3 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+.home-content p {
+    font-size: 1.6rem;
+}
+.social-icons a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 4rem;
+    height: 4rem;
+    background-color: transparent;
+    border: 0.2rem solid blue;
+    font-size: 2rem;
+    border-radius: 50%;
+    margin: 3rem 1.5rem 3rem 0;
+    color: blue;
+    transition: 0.3s ease;
+}
+.social-icons a:hover {
+color: black;
+background-color: blue;
+transform: scale(1.3) translateY(-5px);
+box-shadow: 3px 2px 25px blue;
+}
+
+.btn-container {
+margin-top: 2rem;
+
+
+}
+
+.btn{
+padding: 1rem 2.8rem; 
+border:2px dashed blue;
+color: blue;
+font-size: 1.6rem;
+font-weight: 600;
+letter-spacing: 0.3rem;
+border-radius: 4rem;
+transition: 0.3s ease;
+}
+
+.btn:hover  {
+color: black;
+background-color: blue;
+box-shadow: 0px 0px 25px blue;
+
+}
+
+.typing-text {
+font-size: 6rem;
+color: white;
+}
+.typing-text span{
+    position: relative;
+
+}
+
+.typing-text span::before{
+    content:"Разработчик";
+    color:blue;
+    animation: words 25s infinite;
+}
+
+@keyframes words {
+    0%, 20%{
+        content:"Обществознание";
+    }
+    21%, 40%{
+        content:"ММА";
+    }
+    41%, 60% {
+        content: "Вебдизайн";
+    }
+    61%, 80%{
+        content:"Халф-лайф";
+    }
+81%, 100%{
+    content:"Cs-go";
+}
+}
+
+.typing-text span::after{
+    content: "";
+    background-color: black;
+    position: absolute;
+    height: 100%;
+    border-left:8px solid black ;
+    right: -12px;
+    animation: cursor 0.6s infinite
+}
+@keyframes cursor{
+    to{
+        border-left:8px solid blue ;
+    }
+}
+
+
